@@ -1,0 +1,22 @@
+<div class="wrapper">
+  <div class="title">First component</div>
+  <form class="connection-parent-form" (ngSubmit)="sendToChild()">
+    <input
+      type="text"
+      class="connection-form__input"
+      [(ngModel)]="inputMessage"
+      name="parentInput"
+    />
+    <button class="connection-form__button">Send</button>
+  </form>
+  <div class="info-from-child">
+    <div class="info-title">Info from child:</div>
+    <div class="info-item">{{ messageFromChildToParent }}</div>
+  </div>
+  <div>
+    <app-first-child
+      [messageFromParentToChild]="messageFromParentToChild"
+      (childMessageEvent)="takeFromChild($event)"
+    />
+  </div>
+</div>

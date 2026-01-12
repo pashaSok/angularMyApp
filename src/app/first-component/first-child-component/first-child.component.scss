@@ -1,0 +1,62 @@
+.wrapper {
+  border: 3px solid #000;
+  padding: 10px;
+  border-radius: 5px;
+  .title {
+    font-size: 16px;
+    color: #000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .connection-child-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    .connection-form__input {
+      padding-left: 10px;
+      width: 150px;
+      height: 20px;
+      border: 2px solid #000;
+      border-radius: 3px;
+      font-size: 16px;
+      font-weight: 500;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      &:hover {
+        cursor: pointer;
+      }
+    }
+    .connection-form__button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100px;
+      padding: 2px;
+      font-size: 16px;
+      font-weight: 500;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff;
+      border-radius: 3px;
+      &:hover {
+        cursor: pointer;
+        background-color: #eee5e5;
+      }
+    }
+  }
+  .info-from-parent {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 10px;
+    .info-item {
+      border: 1px solid #000;
+      width: 150px;
+      height: 25px;
+      border-radius: 2px;
+    }
+  }
+}
